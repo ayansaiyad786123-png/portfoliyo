@@ -1,0 +1,230 @@
+/* ================================ */
+/* COLOR VARIABLES */
+/* ================================ */
+:root {
+  --navy: #081a2b;
+  --sky: #4fc3f7;
+  --purple: #a855f7;
+  --text-light: #f4f4f4;
+  --text-dark: #111;
+}
+
+/* ================================ */
+/* BASE STYLING */
+/* ================================ */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--navy);
+  color: var(--text-light);
+  scroll-behavior: smooth;
+  transition: 0.4s;
+}
+
+/* Section Fade-in Animation */
+section {
+  padding: 100px 10%;
+  min-height: 100vh;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1s ease;
+}
+section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================================ */
+/* HEADER */
+/* ================================ */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 10%;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 999;
+}
+
+header h1 {
+  color: var(--sky);
+}
+
+nav a {
+  margin: 0 15px;
+  color: var(--text-light);
+  text-decoration: none;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: var(--purple);
+  text-shadow: 0 0 10px var(--purple);
+}
+
+/* Mode Button */
+#modeToggle {
+  padding: 8px 12px;
+  background: var(--sky);
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ================================ */
+/* HOME */
+/* ================================ */
+#home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 50px;
+  color: var(--sky);
+  text-shadow: 0 0 15px var(--sky);
+}
+
+/* Typing Cursor */
+.typing {
+  font-size: 22px;
+  color: var(--purple);
+  border-right: 3px solid var(--purple);
+  animation: blink 0.7s infinite;
+}
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* Circular Image Placeholder */
+.hero-img {
+  width: 260px;
+  height: 260px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 50%;
+  border: 3px solid var(--purple);
+  box-shadow: 0 0 20px var(--purple);
+}
+
+/* Social Icons */
+.social-icons a {
+  font-size: 30px;
+  color: var(--sky);
+  margin-right: 10px;
+  transition: 0.3s;
+}
+.social-icons a:hover {
+  transform: scale(1.2);
+  color: var(--purple);
+}
+
+/* ================================ */
+/* ABOUT */
+/* ================================ */
+#about img {
+  width: 260px;
+  border-radius: 12px;
+}
+
+.skills {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.skill {
+  padding: 10px 16px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  border: 2px solid var(--purple);
+  transition: 0.3s;
+}
+.skill:hover {
+  box-shadow: 0 0 12px var(--purple);
+  transform: scale(1.1);
+}
+
+/* ================================ */
+/* PROJECTS */
+/* ================================ */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, auto));
+  gap: 20px;
+}
+
+.project-card {
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  border: 2px solid var(--sky);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px var(--purple);
+}
+
+/* ================================ */
+/* CONTACT */
+/* ================================ */
+form {
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 2px solid var(--purple);
+  background: rgba(255,255,255,0.08);
+  color: var(--text-light);
+}
+
+button {
+  padding: 12px;
+  background: var(--sky);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+button:hover {
+  background: var(--purple);
+  box-shadow: 0 0 15px var(--purple);
+}
+
+/* ================================ */
+/* LIGHT MODE */
+/* ================================ */
+.light-mode {
+  background: #eef1f6;
+  color: var(--text-dark);
+}
+.light-mode header {
+  background: rgba(0,0,0,0.05);
+}
+.light-mode input, 
+.light-mode textarea {
+  background: white;
+  color: var(--text-dark);
+}
+
+/* ================================ */
+/* CANVAS BACKGROUND */
+/* ================================ */
+#bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0; left: 0;
+  z-index: -1;
+}
