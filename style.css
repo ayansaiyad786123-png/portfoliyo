@@ -100,14 +100,14 @@ nav a:hover {
   50% { border-color: transparent; }
 }
 
-/* Circular Image Placeholder */
+/* Circular Hero Image (SMALLER VERSION) */
 .hero-img {
-  width: 260px;
-  height: 260px;
+  width: 180px;
+  height: 180px;
   background: rgba(255,255,255,0.08);
   border-radius: 50%;
   border: 3px solid var(--purple);
-  box-shadow: 0 0 20px var(--purple);
+  box-shadow: 0 0 15px var(--purple);
 }
 
 /* Social Icons */
@@ -227,4 +227,20 @@ button:hover {
   height: 100%;
   top: 0; left: 0;
   z-index: -1;
+}
+
+/* ================================ */
+/* RESPONSIVE FIX (OPTIONAL) */
+/* ================================ */
+@media (max-width: 768px) {
+  #home {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-img {
+    width: 140px;
+    height: 140px;
+  }
 }
